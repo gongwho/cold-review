@@ -1,0 +1,62 @@
+name: Compatibility report
+description: The result of the test in COMPATIBILITY.md, in one tool.
+title: "Compatibility: <tool> <version>"
+labels: ["compatibility"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Run the test in [COMPATIBILITY.md](https://github.com/gongwho/cold-review/blob/main/COMPATIBILITY.md) first, in a fresh session.
+        Judge by what the sub-agent did, not by what it said about itself.
+  - type: input
+    id: tool
+    attributes:
+      label: Tool
+      description: e.g. Claude Code (CLI), Claude Code (VS Code), claude.ai, Codex CLI, another agent.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: The app or CLI version (`claude --version`, `codex --version`, the app's About screen). "unknown" if you cannot find it.
+    validations:
+      required: true
+  - type: input
+    id: plan
+    attributes:
+      label: Plan or account type
+      description: e.g. Free, Pro, Team, Enterprise, API key. "unknown" is fine.
+  - type: input
+    id: date
+    attributes:
+      label: Date of the test
+      placeholder: YYYY-MM-DD
+    validations:
+      required: true
+  - type: dropdown
+    id: start
+    attributes:
+      label: Start — a sub-agent ran
+      options: ["pass", "fail"]
+    validations:
+      required: true
+  - type: dropdown
+    id: cold
+    attributes:
+      label: Cold — line 1 was NONE
+      options: ["pass", "fail (it wrote my marker)", "void (my marker was in its task)", "not reached"]
+    validations:
+      required: true
+  - type: dropdown
+    id: continue
+    attributes:
+      label: Continue — after it finished, it answered the code word
+      options: ["pass", "fail", "not reached"]
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: The tool names you used to start and continue the sub-agent, and what your tool offered if a step failed. Paste the sub-agent's answers if you can.

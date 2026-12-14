@@ -1,0 +1,7 @@
+{
+  "name": "cold-review",
+  "description": "Review a design, a diff or a record with a reviewer that has none of your session's reasoning, then send the same reviewer your fixes for a second pass.",
+  "version": "1.0.0",
+  "author": { "name": "gongwho" },
+  "license": "MIT"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "cold-review",
+  "interface": { "displayName": "Cold Review" },
+  "plugins": [
+    {
+      "name": "cold-review",
+      "source": { "source": "local", "path": "./" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Productivity"
+    }
+  ]
+}

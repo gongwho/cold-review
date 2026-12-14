@@ -1,0 +1,5 @@
+{
+  "name": "cold-review",
+  "version": "1.0.0",
+  "description": "Review a design, a diff or a record with a reviewer that has none of your session's reasoning, then send the same reviewer your fixes for a second pass."
+}

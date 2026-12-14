@@ -1,0 +1,11 @@
+{
+  "name": "cold-review",
+  "owner": { "name": "gongwho" },
+  "plugins": [
+    {
+      "name": "cold-review",
+      "source": "./",
+      "description": "Review a design, a diff or a record with a reviewer that has none of your session's reasoning, then send the same reviewer your fixes for a second pass."
+    }
+  ]
+}
